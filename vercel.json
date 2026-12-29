@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/chat" }
+  ],
+  "functions": {
+    "api/chat.py": {
+      "maxDuration": 30
+    }
+  }
+}
