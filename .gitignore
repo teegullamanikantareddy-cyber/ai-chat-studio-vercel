@@ -1,0 +1,14 @@
+# Environment variables & secrets (NEVER commit these!)
+.env
+.env.local
+.vercel
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
